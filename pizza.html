@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>Egyszerű Pizza</title>
+<link rel="stylesheet" href="pizza.css">
+</head>
+<body>
+
+<h1> Pizza rendelés</h1>
+
+<div class="container">
+
+  <div class="box">
+    <h2>Válassz</h2>
+
+    <p>Méret:</p>
+    <select id="meret">
+      <option value="0">Kicsi (+0 Ft)</option>
+      <option value="800">Közepes (+800 Ft)</option>
+      <option value="1500">Nagy (+1500 Ft)</option>
+    </select>
+
+    <p>Szósz:</p>
+    <select id="szosz">
+      <option value="0">-- válassz --</option>
+      <option value="300">Paradicsomos (+300 Ft)</option>
+      <option value="400">Tejfölös (+400 Ft)</option>
+    </select>
+
+    <p>Feltétek:</p>
+    <label><input type="checkbox" value="500"> Sajt (+500)</label><br>
+    <label><input type="checkbox" value="600"> Sonka (+600)</label><br>
+    <label><input type="checkbox" value="450"> Gomba (+450)</label>
+
+    <p>Darab:</p>
+    <input type="number" id="db" value="1" min="1">
+
+    <br><br>
+    <button onclick="kosarba()">Kosárba</button>
+
+    <p>Összesen: <span id="osszeg">0</span> Ft</p>
+  </div>
+
+  <div class="box">
+    <h2>🛒 Kosár</h2>
+    <div id="kosar">A kosár üres</div>
+    <h3>Végösszeg: <span id="vegosszeg">0</span> Ft</h3>
+  </div>
+
+</div>
+
+<script src="pizza.js"></script>
+</body>
+</html>
